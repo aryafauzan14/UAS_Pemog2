@@ -1,0 +1,30 @@
+name: drillmaster_pro
+description: Aplikasi manajemen jasa pengeboran
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # PAKET KOMPATIBEL YANG SUDAH DITES:
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.16.2  # INI VERSI YANG KOMPATIBEL dengan firebase_core 2.32.0
+  cloud_firestore: ^4.15.2  # Versi kompatibel
+  # firebase_storage: ^11.5.2  # OPSIONAL: hapus dulu jika tidak perlu
+
+  animations: ^2.0.8
+  cupertino_icons: ^1.0.2
+  # Provider untuk state management
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
